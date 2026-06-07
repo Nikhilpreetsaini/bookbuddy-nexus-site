@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookBuddy Nexus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>BookBuddy Nexus</h1>
+    <p>Your personal reading community</p>
+  </header>
+
+  <main>
+    <!-- Add Book Section -->
+    <section id="add-book-section" class="card">
+      <h2>Add a New Book</h2>
+      <form id="add-book-form">
+        <div class="form-group">
+          <label for="book-title">Title</label>
+          <input type="text" id="book-title" required>
+        </div>
+        <div class="form-group">
+          <label for="book-author">Author</label>
+          <input type="text" id="book-author" required>
+        </div>
+        <div class="form-group">
+          <label for="book-genre">Genre</label>
+          <input type="text" id="book-genre">
+        </div>
+        <div class="form-group">
+          <label for="book-description">Description</label>
+          <textarea id="book-description" rows="3"></textarea>
+        </div>
+        <button type="submit">Add Book</button>
+      </form>
+    </section>
+
+    <!-- Book List Section -->
+    <section id="books-section" class="card">
+      <h2>Books</h2>
+      <div class="search-container">
+        <input type="text" id="search-books" placeholder="Search books by title or author">
+      </div>
+      <ul id="books-list"></ul>
+    </section>
+
+    <!-- Add Post Section -->
+    <section id="add-post-section" class="card">
+      <h2>Share a Post</h2>
+      <form id="add-post-form">
+        <div class="form-group">
+          <label for="post-caption">Caption</label>
+          <textarea id="post-caption" rows="2" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="post-book">Tag Book</label>
+          <select id="post-book"></select>
+        </div>
+        <button type="submit">Post</button>
+      </form>
+    </section>
+
+    <!-- Posts List Section -->
+    <section id="posts-section" class="card">
+      <h2>Community Posts</h2>
+      <ul id="posts-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 BookBuddy Nexus</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
