@@ -122,3 +122,25 @@ footer {
   background-color: #f4f4f4;
   color: #777;
 }
+
+/* Reading log and streak styling */
+.streak-info {
+  font-style: italic;
+  margin: 0.5rem 0;
+  color: #555;
+}
+
+.log-session-button,
+.delete-book-button {
+  margin-right: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.reading-log-item {
+  border-bottom: 1px solid #eee;
+  padding: 0.75rem 0;
+}
+
+.reading-log-item:last-child {
+  border-bottom: none;
+}
